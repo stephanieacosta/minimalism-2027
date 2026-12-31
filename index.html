@@ -1,0 +1,116 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Minimalism 2027</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Minimalism">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#E2EEFC">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Jost:wght@300;400&display=swap">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html,body{background:#FDF1F6}body{margin:0;color:#3F4660;font:300 17px/1.5 Jost,sans-serif}
+main{max-width:880px;margin:auto;padding:clamp(16px,6vw,64px);display:flex;flex-direction:column;gap:24px}
+h1,h2,.q{font-family:'Cormorant Garamond',serif;font-weight:500;font-style:italic;margin:0;line-height:1.15}
+h1{font-size:clamp(46px,11vw,92px);text-align:center}h2{font-size:32px;margin-bottom:8px}.q{font-size:28px;text-align:center}
+.c{background:#fff;border-radius:24px;padding:24px 28px;min-width:0}.b{background:#D6E6F7}.l{background:#EBDFF3}.p{background:#F9D4E1}
+.g{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.t{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}.m{gap:14px}.m .c{padding:14px 20px}
+input,textarea{font:inherit;color:inherit;background:transparent;border:0;width:100%;min-width:0;padding:8px 0}
+input:not([type=checkbox]),.ln{border-bottom:1px solid #BFD0EA}textarea{resize:vertical}
+label{display:flex;gap:12px;align-items:center;padding:6px 0}
+input[type=checkbox]{appearance:none;width:16px;height:16px;padding:0;border:1px solid #7D89AD;border-radius:50%;flex:none}
+input[type=checkbox]:checked{background:#7D89AD}
+.nav{display:flex;justify-content:space-between;align-items:center}.nav h2{margin:0}
+button{font:inherit;color:inherit;background:transparent;border:1px solid transparent;border-radius:50%;cursor:pointer;padding:0}
+.nav button{width:40px;height:40px;border-color:#BFD0EA}button:disabled{opacity:.4;cursor:default}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;align-items:center;justify-items:center;text-align:center;margin:12px auto;max-width:420px}
+.cal button{-webkit-appearance:none;appearance:none;width:100%;max-width:44px;aspect-ratio:1/1;line-height:1;border-color:#BFD0EA;min-width:0}.cal button[aria-pressed=true]{background:#F9D4E1;border-color:#F9D4E1;font-weight:400}
+.s{display:flex;flex-direction:column;gap:24px}[hidden]{display:none!important}
+#menu{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+#menu button{border-color:#BFD0EA;border-radius:24px;padding:8px 16px;background:#fff}#menu button[aria-current=page]{background:#D6E6F7;border-color:#D6E6F7;font-weight:400}
+.fila{display:flex;gap:12px;align-items:center}
+main{gap:16px;padding-top:16px}main>div:first-child h1{font-size:clamp(32px,9vw,56px)}
+#menu{flex-wrap:nowrap;gap:4px}#menu button{font-size:clamp(12px,3.6vw,16px);padding:8px clamp(6px,2.4vw,16px);white-space:nowrap}
+.g.t.m{grid-template-columns:repeat(auto-fill,minmax(min(46%,180px),1fr));gap:10px}.m .c{padding:12px 14px}.m input{font-size:16px}.m input::placeholder{font-size:13px}
+input:not([type=checkbox]),.ln{border-bottom-color:#8C9BC4}
+html{min-height:100%}body{min-height:100vh;background:transparent}html,:root{background:linear-gradient(160deg,#E2EEFC 0%,#EAF0FC 45%,#FBE3EE 100%) fixed}
+.c{box-shadow:0 6px 20px rgba(63,70,96,.12)}.c.b{background:#C2D9F6}.c.l{background:#E1CFF0}.c.p{background:#F6C6D8}
+#menu button[aria-current=page]{background:#C2D9F6;border-color:#C2D9F6}
+</style></head><body><main id="app">
+<div style="text-align:center"><div style="letter-spacing:8px;font-size:13px">LESS, BUT BETTER</div><h1>minimalism 2027</h1><div id="st" role="status" style="font-size:13px"></div></div>
+<nav id="menu" aria-label="Sections"><button type="button" data-ir="home" aria-current=page>home</button><button type="button" data-ir="shop">shopping</button><button type="button" data-ir="calendar">calendar</button><button type="button" data-ir="year">my year</button><button type="button" data-ir="declutter">declutter</button></nav>
+<div inert class="s" data-s="home">
+<section class="c"><h2>my why</h2><input data-k="q" aria-label="I want less" placeholder="I want less…"><input data-k="p" aria-label="To have more" placeholder="To have more…"><input data-k="pal" aria-label="My word of the year" placeholder="My word of the year…"></section>
+<div class="g t"><section class="c b"><h2>yes</h2><textarea data-k="si" rows="4" aria-label="I buy">Groceries, rent, utilities, health, transport, toiletries</textarea></section>
+<section class="c l"><h2>limited</h2><textarea data-k="tope" rows="4" aria-label="With a limit">Clothes, going out, gifts, home
+Limit: $______</textarea></section>
+<section class="c p"><h2>no</h2><textarea data-k="no" rows="4" aria-label="I don't buy">Impulse buys, duplicate makeup, decor, gadgets</textarea></section></div>
+</div>
+<div inert class="s" data-s="shop" hidden>
+<div class="g"><section class="c"><h2>before buying</h2><div id="antes"></div></section><section class="c"><h2>wait list</h2><div id="lista"></div></section></div>
+</div>
+<div inert class="s" data-s="calendar" hidden>
+<section class="c"><div class="nav"><button type="button" id="ant" aria-label="Previous month">‹</button><h2 id="mes"></h2><button type="button" id="sig" aria-label="Next month">›</button></div>
+<div style="text-align:center;font-size:13px">no-buy days · tap a day to mark it</div><div class="cal" id="cal"></div><p id="racha" style="text-align:center;margin:0"></p></section>
+</div>
+<div inert class="s" data-s="year" hidden>
+<h1 style="font-size:clamp(40px,8vw,64px);margin-top:24px">my year, month by month</h1>
+<div class="g t m" id="meses"></div>
+<p id="total" style="text-align:center;margin:0"></p>
+</div>
+<div inert class="s" data-s="declutter" hidden>
+<div class="g"><section class="c p"><h2>let go</h2><div id="soltar"></div></section><section class="c b"><h2>digital</h2><div id="digital"></div></section></div>
+</div>
+<p class="q">one purchase won't ruin the year; I start again.</p>
+</main><script>
+const $=id=>document.getElementById(id),app=$('app');
+const add=(to,tag,props)=>{const e=Object.assign(document.createElement(tag),props);to.append(e);return e};
+const checks=(id,list)=>list.forEach(t=>{const l=add($(id),'label',{});add(l,'input',{type:'checkbox'}).dataset.k=t;l.append(t)});
+const editables=(id,pre,list)=>[...list,'',''].forEach((t,i)=>{const l=add($(id),'div',{className:'fila'});
+ add(l,'input',{type:'checkbox',ariaLabel:'Done '+(i+1)}).dataset.k=t||pre+'x'+i;
+ add(l,'input',{value:t,placeholder:'Add another…',ariaLabel:'Item '+(i+1)}).dataset.k='tx'+pre+i});
+checks('antes',['Do I already own something that works?','Did I want it before seeing it?','Can I repair or borrow it?','Where will I keep it?','Would I buy it at full price?','I waited 72 hours']);
+editables('soltar','s',['Jan–Mar: closet','Apr–Jun: bathroom','Jul–Sep: kitchen','Oct–Dec: papers and photos']);
+editables('digital','g',['Cancel subscriptions','Delete shopping apps','Unsubscribe from promos','Unfollow temptations']);
+for(let i=1;i<=6;i++)add($('lista'),'input',{ariaLabel:'Wish '+i}).dataset.k='w'+i;
+'January February March April May June July August September October November December'.split(' ').forEach((m,i)=>{const s=add($('meses'),'section',{className:'c'});add(s,'h2',{textContent:m});add(s,'input',{type:'number',placeholder:'Saved: $',ariaLabel:'Saved in '+m}).dataset.k='a'+i;add(s,'input',{placeholder:'Items let go',ariaLabel:'Items let go in '+m}).dataset.k='s'+i});
+const fields=[...app.querySelectorAll('[data-k]')];let S={},timer;
+const total=()=>$('total').textContent='Saved this year: $'+[...Array(12).keys()].reduce((a,i)=>a+(+S['a'+i]||0),0).toLocaleString('en-US');
+app.addEventListener('input',e=>{const f=e.target,k=f.dataset.k;if(!k)return;S[k]=f.type==='checkbox'?f.checked:f.value;total();clearTimeout(timer);timer=setTimeout(save,600)});
+async function save(){try{localStorage.setItem('min27',JSON.stringify(S));$('st').textContent=''}catch(e){$('st').textContent='Could not save'}}
+const MESES='January February March April May June July August September October November December'.split(' ');
+const clave=d=>'d'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+let mes=new Date().getFullYear()===2027?new Date().getMonth():0;
+function cal(){
+ $('mes').textContent=MESES[mes];$('ant').disabled=mes===0;$('sig').disabled=mes===11;
+ const g=$('cal');g.textContent='';
+ 'M T W T F S S'.split(' ').forEach(t=>add(g,'span',{textContent:t}));
+ for(let i=(new Date(2027,mes,1).getDay()+6)%7;i>0;i--)add(g,'span',{});
+ for(let n=1,u=new Date(2027,mes+1,0).getDate();n<=u;n++){
+  const d=new Date(2027,mes,n),k=clave(d),b=add(g,'button',{type:'button',textContent:n,ariaLabel:MESES[mes]+' '+n});
+  b.setAttribute('aria-pressed',!!S[k]);
+  b.onclick=()=>{S[k]=!S[k];b.setAttribute('aria-pressed',S[k]);cuenta();clearTimeout(timer);timer=setTimeout(save,600)};
+ }
+ cuenta();
+}
+function cuenta(){
+ const hoy=new Date();hoy.setHours(0,0,0,0);
+ let n=0,r=0,mejor=0,actual=0;
+ for(let d=new Date(2027,0,1);d.getFullYear()===2027;d.setDate(d.getDate()+1)){
+  if(S[clave(d)]){n++;r++;mejor=Math.max(mejor,r);if(d<=hoy)actual=r}
+  else{if(d<hoy)actual=0;r=0}
+ }
+ if(hoy.getFullYear()>2027)actual=0;
+ $('racha').textContent='Total: '+n+' · Current streak: '+actual+' · Best streak: '+mejor;
+}
+$('ant').onclick=()=>{mes--;cal()};$('sig').onclick=()=>{mes++;cal()};
+$('menu').onclick=e=>{const n=e.target.dataset.ir;if(!n)return;
+ for(const x of $('menu').children){if(x.dataset.ir===n)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')}
+ app.querySelectorAll('[data-s]').forEach(x=>x.hidden=x.dataset.s!==n)};
+function show(data){S={...data};fields.forEach(f=>{const v=S[f.dataset.k];if(v===undefined)return;if(f.type==='checkbox')f.checked=v;else f.value=v});total();cal();app.querySelectorAll('.s').forEach(x=>x.inert=false);}
+let guardado={};
+try{guardado=JSON.parse(localStorage.getItem('min27'))||{}}catch(e){$('st').textContent='Could not read your saved data'}
+show(guardado);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
